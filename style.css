@@ -1,0 +1,214 @@
+/* Universal Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+@font-face {
+    font-family: 'Poppins';
+    src: url('./assets/fonts/Poppins-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./assets/fonts/Poppins-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Poppins';
+    src: url('./assets/fonts/Poppins-ExtraBold.ttf') format('truetype');
+    font-weight:bolder;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('./assets/fonts/Poppins-ExtraBoldItalic.ttf') format('truetype');
+    font-weight:bolder;
+    font-style: italic;
+}
+body{
+    background-color:hsl(0, 0%, 94%);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    gap: 1rem 0;
+}
+/* Container */
+.container {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+#main{
+    max-width:600px;
+    width: 100%;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.5rem 0.5rem 3rem 0.5rem;
+    -webkit-border-radius: 0.5rem 0.5rem 3rem 0.5rem;
+    -moz-border-radius: 0.5rem 0.5rem 3rem 0.5rem;
+    -ms-border-radius: 0.5rem 0.5rem 3rem 0.5rem;
+    -o-border-radius: 0.5rem 0.5rem 3rem 0.5rem;
+}
+
+.input-div{
+    display: flex;
+    gap: 1.5rem;
+    font-family: 'Poppins';
+    text-transform: uppercase;
+    font-weight: bold;
+    color:hsl(0, 1%, 44%) ;
+}
+
+.inps{
+    width: 6rem;
+    aspect-ratio: 2/1;
+    font-weight: 600;
+    letter-spacing: 0.1rem;
+    font-size: 1.2rem;
+    padding-left: .8rem;
+    border-radius:0.3rem ;
+    -webkit-border-radius:0.3rem ;
+    -moz-border-radius:0.3rem ;
+    -ms-border-radius:0.3rem ;
+    -o-border-radius:0.3rem ;
+    border: 1px solid rgb(231, 231, 231);
+}
+
+.partition{
+    margin-block: 2rem;
+    height: 0.1rem;
+    width: 100%;
+    background-color: rgb(231, 231, 231);
+    position: relative;
+}
+
+#arrowIc{
+    padding: 0.5rem;
+    background-color: hsl(259, 100%, 65%);
+    border-radius: 50%;
+    -webkit-border-radius: 50;
+    -moz-border-radius: 50;
+    -ms-border-radius: 50;
+    -o-border-radius: 50;
+    position: absolute;
+    top: -1.5rem;
+    right: 0;
+    z-index: 100;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s ease;
+    -webkit-transition: all 0.2s ease;
+    -moz-transition: all 0.2s ease;
+    -ms-transition: all 0.2s ease;
+    -o-transition: all 0.2s ease;
+    
+}
+
+#arrowIc:hover{
+    background-color: hsl(259, 100%, 55%);
+ 
+}
+
+.calculation{
+    display: flex;
+    flex-direction: column;
+    font-size: 2rem;
+    font-family: 'Poppins';
+    font-weight: bolder;
+    font-style: italic;
+    line-height: 4.5rem;
+}
+
+.calculation p span{
+    margin-right: 0.5rem;
+    color:hsl(259, 100%, 65%) ;
+}
+
+#title{
+    font-family: 'Poppins';
+    font-weight: bolder;
+    font-size: 2.5rem;
+    color:hsl(259, 100%, 65%) ;
+}
+.calculation p{
+    font-size: 4rem;
+}
+@media screen and (max-width: 450px) {
+
+    #main{
+        padding: 0.8rem;
+    }
+    .calculation{
+        
+        font-size: 1.5rem;
+      
+    }
+
+    .inps{
+        width: 200px;
+        font-size: 0.8rem;
+        align-items: stretch;
+        aspect-ratio: 4 / 1;
+        text-align: center;
+    }
+    label{
+        font-size: 0.8rem;
+        margin-bottom: 1rem;
+    }
+
+    #arrowImg{
+        width: 1.6rem;
+    }
+    #arrowIc{
+        transform: translateX(-50%);
+        -webkit-transform: translateX();
+        -moz-transform: translateX();
+        -ms-transform: translateX();
+        -o-transform: translateX();
+        left: 50%;
+        width: 2.6rem;
+}
+.calculation{
+    line-height: 3.5rem;
+}
+
+.input-div{
+    justify-content: space-between;
+    gap: 1rem;
+    flex-direction: column;
+    /* align-items: stretch; */
+    align-items: center;
+    text-align: center;
+}
+#title{
+    font-size: 1.5rem;
+}
+.calculation p{
+    font-size: 3rem;
+}
+}
+
+
+@media screen and (max-width: 330px) {
+    .calculation p{
+        font-size: 2rem;
+    }
+
+    .inps{
+        width: 7.25rem;
+        aspect-ratio: 3 / 1;
+        font-size: 0.8rem;
+        text-align: center;
+    }
+}
